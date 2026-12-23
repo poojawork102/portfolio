@@ -34,7 +34,7 @@ export const INTRO_TERMINAL = {
   lines: [
     { text: "POOJA LINGWAT", tone: "name" },
     { text: "AI Full Stack Developer / CSE @ MIT-WPU / Pune", tone: "dim" },
-    { text: "Currently @ Kohler AI Lab. Also building things on my own.", tone: "plain" },
+    { text: "AI Researcher @ Kohler AI Lab. Also building things on my own.", tone: "plain" },
     { text: "Third year, specialising in Cloud Computing.", tone: "dim" },
     { text: "I own every prompt and every line I ship.", tone: "dim" },
     { text: "// Open to tech internships and placements.", tone: "accent" },
@@ -50,7 +50,8 @@ export const ABOUT = {
     "I care about things working out of the box, so I write tests early and keep the stack simple. Outside projects, I've co-written a research paper on **brain-computer interfaces** and spent two semesters as an elected student representative.",
   ],
   now: [
-    { label: "Building", text: "Plumbline's next version in the Kohler AI Lab" },
+    { label: "Building", text: "DHAAGA, an agent that keeps powerloom MSMEs on top of their GST filings" },
+    { label: "Researching", text: "Plumbline's next version as an AI Researcher at the Kohler AI Lab" },
     { label: "Learning", text: "Docker, Jenkins and Kubernetes in my cloud and DevOps lab" },
     { label: "Preparing", text: "for placements and internships" },
   ],

@@ -160,4 +160,35 @@ const money = `
 <rect x="48" y="262" width="170" height="8" rx="4" fill="#4f46e5"/>
 `;
 
-export const PROJECT_ART: Record<string, string> = { plan, qc, risk, net, money };
+/** DHAAGA: a compliance desk for powerloom units — paper white, indigo, saffron. */
+const loom = `
+<rect width="640" height="384" fill="#fdfbf7"/>
+<g stroke="#2f4858" stroke-width="2" opacity="0.5">
+  <path d="M60 70v250M92 70v250M124 70v250M156 70v250M188 70v250M220 70v250M252 70v250"/>
+</g>
+<g stroke="#e07a3f" stroke-width="7" stroke-linecap="round">
+  <path d="M60 112h192"/>
+  <path d="M60 158h192"/>
+  <path d="M60 204h192"/>
+</g>
+<g stroke="#c9b9a6" stroke-width="7" stroke-linecap="round">
+  <path d="M60 250h192"/>
+  <path d="M60 296h118"/>
+</g>
+<text x="60" y="52" fill="#8a7f72" font-family="${MONO}" font-size="12">Bhiwandi unit 07</text>
+<g font-family="${SANS}">
+  <text x="330" y="58" fill="#8a7f72" font-size="14">Returns this quarter</text>
+  <text x="330" y="104" fill="#1d2b33" font-family="${DISPLAY}" font-weight="800" font-size="38">3 of 4 filed</text>
+</g>
+<g font-family="${MONO}" font-size="13">
+  <text x="330" y="156" fill="#2e7d4f">GSTR-1      filed</text>
+  <text x="330" y="184" fill="#2e7d4f">GSTR-3B     filed</text>
+  <text x="330" y="212" fill="#2e7d4f">e-way bill  ok</text>
+  <text x="330" y="240" fill="#c2410c">GSTR-9      due in 6 days</text>
+</g>
+<rect x="330" y="268" width="246" height="58" rx="8" fill="#eef2f4" stroke="#d3dde2"/>
+<text x="346" y="292" fill="#2f4858" font-family="${SANS}" font-size="13">Agent drafted GSTR-9 from</text>
+<text x="346" y="312" fill="#2f4858" font-family="${SANS}" font-size="13">your invoices. Review and file.</text>
+`;
+
+export const PROJECT_ART: Record<string, string> = { plan, qc, risk, net, money, loom };

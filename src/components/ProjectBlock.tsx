@@ -26,8 +26,9 @@ export function ProjectBlock({ project, index, total }: { project: Project; inde
 
   return (
     <Reveal as="article" className="border-t border-[var(--line)] pt-10">
-      {/* The preview, in a plain window frame. */}
-      <div className="overflow-hidden rounded-[14px] border border-[var(--line-2)]">
+      {/* The preview, in a plain window frame. Capped so it stays an
+          illustration of the project rather than the whole screen. */}
+      <div className="max-w-[640px] overflow-hidden rounded-[14px] border border-[var(--line-2)]">
         <div className="flex items-center justify-between gap-4 border-b border-[var(--line)] bg-sand px-4 py-2.5 font-mono text-[0.76rem] text-muted">
           <span>
             {n} <span className="text-ink">{project.name}</span>
