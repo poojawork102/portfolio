@@ -18,9 +18,9 @@ export function Projects() {
         </Reveal>
 
         {/* One layout everywhere: each project read straight down the page. */}
-        <div className="grid gap-16">
+        <div className="grid gap-14">
           {PROJECTS.map((p, i) => (
-            <ProjectBlock key={p.slug} project={p} index={i} total={PROJECTS.length} />
+            <ProjectBlock key={p.slug} project={p} index={i} />
           ))}
         </div>
       </div>
