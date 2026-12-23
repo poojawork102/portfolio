@@ -10,6 +10,18 @@ export async function Recognition() {
   const [stats, contributions] = await Promise.all([getGitHubStats(SITE.githubUser), getContributions(SITE.githubUser)]);
   const num = (v: number | undefined) => (v === undefined ? "-" : v);
 
+  // Follower counts and a join date say nothing about how someone works, so the
+  // card shows how often she actually ships instead.
+  const days = contributions?.days;
+  const activeDays = days?.filter((d) => d.count > 0).length;
+  const longestStreak = days?.reduce<{ best: number; run: number }>(
+    (acc, d) => {
+      const run = d.count > 0 ? acc.run + 1 : 0;
+      return { best: Math.max(acc.best, run), run };
+    },
+    { best: 0, run: 0 },
+  ).best;
+
   return (
     <section id="recognition" className="section">
       <div className="wrap">
@@ -73,8 +85,8 @@ export async function Recognition() {
             <div className="mt-5 grid grid-cols-3 gap-4">
               {[
                 [num(stats?.repos), "Public repos"],
-                [num(stats?.followers), "Followers"],
-                [num(stats?.since), "Member since"],
+                [num(activeDays), "Days shipped, past year"],
+                [num(longestStreak), "Longest streak"],
               ].map(([v, l]) => (
                 <div key={l}>
                   <b className="block font-display text-[2rem] leading-none">{v}</b>

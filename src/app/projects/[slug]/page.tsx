@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, Play } from "lucide-react";
+import { ArrowLeft, Globe, Play } from "lucide-react";
 import { PROJECTS } from "@/data/projects";
 import { SITE } from "@/data/profile";
 import { ProjectPreview } from "@/components/ProjectPreview";
@@ -47,8 +47,13 @@ export default async function ProjectPage({ params }: PageProps<"/projects/[slug
             <h1 className="mt-5 font-display text-[clamp(2.6rem,6vw,4.6rem)] font-extrabold leading-none tracking-[-0.03em]">{p.name}</h1>
             <p className="sub text-[1.2rem]">{p.summary}</p>
             <div className="mt-6 flex flex-wrap gap-2.5">
+              {p.live && (
+                <a className="pill pill-solid" href={p.live} target="_blank" rel="noopener noreferrer">
+                  <Globe size={16} aria-hidden /> Open the live site
+                </a>
+              )}
               {p.demo && (
-                <a className="pill pill-solid" href={p.demo} target="_blank" rel="noopener noreferrer">
+                <a className={p.live ? "pill pill-line" : "pill pill-solid"} href={p.demo} target="_blank" rel="noopener noreferrer">
                   <Play size={16} fill="currentColor" aria-hidden /> Watch demo
                 </a>
               )}

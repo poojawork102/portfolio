@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { motion, useMotionValueEvent, useReducedMotion, useScroll, useSpring, useTransform } from "framer-motion";
 import { useLenis } from "lenis/react";
-import { ArrowUpRight, Play } from "lucide-react";
+import { ArrowUpRight, Globe, Play } from "lucide-react";
 import type { Project } from "@/data/projects";
 import { GitHubIcon } from "./BrandIcons";
 import { Burst } from "./Burst";
@@ -115,6 +115,11 @@ export function ProjectDeck({ projects, previews }: { projects: Project[]; previ
                         ))}
                       </div>
                       <div className="mt-auto flex flex-wrap gap-2.5 pt-2">
+                        {p.live && (
+                          <a className="btn-sm" href={p.live} target="_blank" rel="noopener noreferrer">
+                            <Globe size={14} aria-hidden /> Live site
+                          </a>
+                        )}
                         {p.demo && (
                           <a className="btn-sm" href={p.demo} target="_blank" rel="noopener noreferrer">
                             <Play size={14} fill="currentColor" aria-hidden /> Demo

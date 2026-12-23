@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { ArrowRight, Play } from "lucide-react";
+import { ArrowRight, Globe, Play } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import type { Project } from "@/data/projects";
 import { GitHubIcon } from "./BrandIcons";
@@ -62,6 +62,11 @@ export function ProjectCard({ project, preview }: { project: Project; preview: R
 
           <div className="mt-auto flex flex-wrap items-center justify-between gap-3 pt-1.5">
             <div className="flex flex-wrap gap-2">
+              {project.live && (
+                <a className="btn-sm" href={project.live} target="_blank" rel="noopener noreferrer">
+                  <Globe size={14} aria-hidden /> Live site
+                </a>
+              )}
               {project.demo && (
                 <a className="btn-sm" href={project.demo} target="_blank" rel="noopener noreferrer">
                   <Play size={14} fill="currentColor" aria-hidden /> Demo

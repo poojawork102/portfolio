@@ -22,7 +22,7 @@ export const HERO = {
   proof: [
     { value: "Selected", label: "Kohler AI Lab, MIT-WPU" },
     { value: "Top 100", label: "of 450+ teams, SIH 2026" },
-    { value: "8.54", label: "CGPA, B.Tech CSE" },
+    { value: "8.57", label: "CGPA, B.Tech CSE" },
   ],
   // **double stars** make a phrase bold
   intro:
@@ -67,7 +67,7 @@ export const ABOUT = {
 };
 
 export const EDUCATION = {
-  cgpa: "8.54",
+  cgpa: "8.57",
   scale: "/ 10",
   degree: "B.Tech, Computer Science and Engineering",
   school: "MIT World Peace University, Pune. Specialising in Cloud Computing.",

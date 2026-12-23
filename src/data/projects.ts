@@ -10,6 +10,9 @@ export type Project = {
   summary: string;
   tech: string[];
   code?: string;
+  /** The deployed app, if it is live. */
+  live?: string;
+  /** A recorded walkthrough. */
   demo?: string;
   image?: string;
   art?: string;
@@ -25,6 +28,7 @@ export const PROJECTS: Project[] = [
     summary: "Plain-English brief in, budget-checked bathroom floor plan out, in under two seconds.",
     tech: ["Python","Flask","Gemini API","Constraint solver","pytest"],
     code: "https://github.com/poojawork102/plumbline",
+    live: "https://plumbline-azure.vercel.app",
     demo: "https://youtu.be/HDnUypq6zeM",
     art: "plan",
     featured: true,
@@ -85,7 +89,8 @@ export const PROJECTS: Project[] = [
     category: "Full Stack",
     summary: "Student finance tracker with category budgets, over-limit alerts and weekly trends.",
     tech: ["Flask","MySQL","C++","Vercel"],
-    code: "https://github.com/poojawork102",
+    code: "https://github.com/poojawork102/unipocket",
+    live: "https://uni-pocket.vercel.app",
     art: "money",
     details: [
       { label: "Problem", text: "Students lose track of small daily spends until the month is gone." },
