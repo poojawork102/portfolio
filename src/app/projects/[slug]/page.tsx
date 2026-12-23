@@ -65,8 +65,8 @@ export default async function ProjectPage({ params }: PageProps<"/projects/[slug
             </div>
           </Reveal>
 
-          <Reveal className="card relative mt-10 aspect-[640/384] overflow-hidden bg-art-bg">
-            <ProjectPreview project={p} priority />
+          <Reveal className="card relative mt-10 aspect-[640/384] overflow-hidden bg-cream">
+            <ProjectPreview project={p} priority fit="contain" />
           </Reveal>
 
           <div className="mt-12 grid gap-10 lg:grid-cols-[2fr_1fr]">

@@ -89,7 +89,7 @@ export const EXPERIENCE: Role[] = [
     when: "Sep 2026 to now",
     tag: "On-site",
     place: "Pune",
-    title: "Member, Kohler AI Lab",
+    title: "AI Researcher, Kohler AI Lab",
     org: "Kohler with MIT-WPU",
     points: [
       "Selected after an aptitude test across the CSE division, a prototype round of 100 and two interview rounds at Kohler's office.",

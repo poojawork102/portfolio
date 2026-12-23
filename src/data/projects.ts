@@ -29,7 +29,6 @@ export const PROJECTS: Project[] = [
     tech: ["Python","Flask","Gemini API","Constraint solver","pytest"],
     code: "https://github.com/poojawork102/plumbline",
     live: "https://plumbline-azure.vercel.app",
-    demo: "https://youtu.be/HDnUypq6zeM",
     art: "plan",
     featured: true,
     details: [
